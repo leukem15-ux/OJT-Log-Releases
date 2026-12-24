@@ -8,9 +8,9 @@ Downloads are free and do not require a GitHub account. This repository contains
 
 ## Install
 
-- Windows 10/11, 64-bit: for v1.53.29, download the [standalone Setup.exe](https://github.com/leukem15-ux/OJT-Log-Releases/releases/download/v1.53.29/OJT-Log-v1.53.29-Windows-x64-Setup.exe), exit OJT Log from the tray, then run the downloaded installer. **No ZIP extraction is needed.** For later versions, use the Windows Setup.exe asset on the latest release page.
+- Windows 10/11, 64-bit: for v1.53.30, download the [standalone Setup.exe](https://github.com/leukem15-ux/OJT-Log-Releases/releases/download/v1.53.30/OJT-Log-v1.53.30-Windows-x64-Setup.exe), exit OJT Log from the tray, then run the downloaded installer. **No ZIP extraction is needed.** For later versions, use the Windows Setup.exe asset on the latest release page.
 - Older Windows releases that provide only a ZIP: extract the entire folder, exit OJT Log from the tray, then run `OJT Log Setup.exe` from the extracted folder.
-- Android: install the APK over your existing app. Do not uninstall first if you want to retain local data. Android asks for installation approval.
+- Android: download the [v1.53.30 APK](https://github.com/leukem15-ux/OJT-Log-Releases/releases/download/v1.53.30/OJT-Log-v1.53.30-Android.apk) and install it over your existing app. Do not uninstall first if you want to retain local data. Android asks for installation approval. If Google sync is still pending after the update, use Connect once with the **same Google account**; do not log out or clear your data.
 - Compare your downloaded files with `SHA256SUMS.txt`.
 
 Back up important records before updating. Update all devices on the same Google account together. Older and newer clients may coexist, but concurrent mixed-version synchronization is best effort, not guaranteed lossless. Windows and Android versions can differ. Automatic Source code archives are not app installers. Never upload journal backups, tokens, passwords, or signing keys here.
